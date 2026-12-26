@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 140" width="420" height="140" role="img" aria-label="Bengkel Koding">
+  <!-- Outer b shape -->
+  <path fill="#00096e" d="M36 16c0-6.6 5.4-12 12-12s12 5.4 12 12v22c9.8-6.4 21.5-10 34-10 33.1 0 60 25.1 60 56s-26.9 56-60 56-58-24.8-58-56V16z"/>
+  <!-- White ring inside b -->
+  <circle cx="94" cy="84" r="41" fill="#ffffff"/>
+  <!-- Inner dark circle -->
+  <circle cx="94" cy="84" r="27" fill="#00096e"/>
+  <!-- K letter -->
+  <text x="94" y="96" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="36" font-weight="700" fill="#ffffff">K</text>
+  <!-- Wordmark -->
+  <text x="176" y="64" font-family="Liberation Sans, Arial, sans-serif" font-size="48" font-weight="700" fill="#000000">Bengkel</text>
+  <text x="176" y="118" font-family="Liberation Sans, Arial, sans-serif" font-size="48" font-weight="700" fill="#000000">Koding</text>
+</svg>
+
